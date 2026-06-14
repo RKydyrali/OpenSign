@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "words": [
+    "hello",
+    "thanks",
+    "yes",
+    "no",
+    "please",
+    "sorry",
+    "help",
+    "water",
+    "food",
+    "bathroom",
+    "good",
+    "bad",
+    "more",
+    "stop",
+    "wait",
+    "name",
+    "understand",
+    "learn",
+    "friend",
+    "love"
+  ],
+  "description": "Seed metadata for the 20-word LSTM classifier. Landmark sequences are generated synthetically at build time."
+}
